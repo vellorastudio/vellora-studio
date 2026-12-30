@@ -1,134 +1,130 @@
-
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>VELLORA STUDIO | Design & Criatividade</title>
-<meta name="description" content="VELLORA STUDIO — Design gráfico personalizado com elegância e preços acessíveis.">
-<style>
-*{margin:0;padding:0;box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{background:#090909;color:#f5f2eb;font-family:Arial,sans-serif}
-header{height:85px;padding:0 8%;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #29241b;background:#090909}
-.logo{font-size:23px;letter-spacing:4px;font-weight:bold;color:#d5b36b}
-nav{display:flex;gap:25px}
-nav a{color:#ddd;text-decoration:none;font-size:13px}
-nav a:hover{color:#d5b36b}
-.hero{min-height:570px;padding:110px 8%;display:flex;flex-direction:column;justify-content:center;background:radial-gradient(ellipse at 80% 50%,#3b2c18,#15120e 30%,#090909 70%)}
-.tag{color:#d5b36b;letter-spacing:5px;font-size:11px;margin-bottom:25px}
-h1{font-size:clamp(43px,7vw,78px);max-width:800px;line-height:1.08}
-h1 span{color:#d5b36b}
-.hero p{color:#aaa;line-height:1.8;max-width:490px;margin:25px 0 30px}
-.btn{display:inline-block;padding:16px 26px;background:#d5b36b;color:#090909;text-decoration:none;font-size:12px;font-weight:bold;letter-spacing:1px;border-radius:3px;width:max-content}
-section{padding:85px 8%}
-.label{color:#d5b36b;letter-spacing:4px;font-size:11px;margin-bottom:15px}
-h2{font-size:36px;margin-bottom:35px}
-.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:22px}
-.card{background:#131313;border:1px solid #30291e;padding:30px;border-radius:5px;transition:.3s}
-.card:hover{transform:translateY(-5px);border-color:#d5b36b}
-.card h3{font-size:19px;margin-bottom:15px}
-.card p{color:#999;font-size:14px;line-height:1.7}
-.price{font-size:35px;color:#d5b36b;font-weight:bold;margin:25px 0}
-.card a{display:block;text-align:center;background:#d5b36b;color:#090909;padding:13px;text-decoration:none;font-weight:bold;font-size:12px;border-radius:3px}
-.about{background:#111}
-.about p{max-width:650px;color:#aaa;line-height:1.9}
-.contact{max-width:650px;margin:auto}
-input,select,textarea{display:block;width:100%;padding:16px;margin:12px 0;background:#151515;border:1px solid #39332a;border-radius:3px;color:white;font:inherit}
-button{padding:16px 25px;background:#d5b36b;border:0;color:#090909;font-weight:bold;cursor:pointer;border-radius:3px}
-footer{padding:35px 8%;border-top:1px solid #29241b;text-align:center;color:#777;font-size:12px}
-@media(max-width:650px){header{height:auto;min-height:75px;flex-wrap:wrap;padding:18px 5%;gap:17px}nav{gap:14px;flex-wrap:wrap}nav a{font-size:11px}.hero{padding:85px 7%}section{padding:60px 7%}}
-</style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0b0b0d">
+  <title>VELLORA STUDIO | Design & Criatividade</title>
+  <meta name="description" content="Design personalizado, identidade visual e materiais para divulgar sua marca. Conheça a VELLORA STUDIO.">
+  <style>
+    :root{--bg:#0b0b0d;--panel:#141416;--panel2:#1b1a18;--gold:#d7b56d;--gold2:#f0d99e;--text:#f5f1e8;--muted:#b9b3a6;--line:#373127}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--text);font-family:Arial,Helvetica,sans-serif;line-height:1.6}
+    a{color:inherit;text-decoration:none}.wrap{width:min(1100px,92%);margin:auto}
+    header{position:sticky;top:0;z-index:10;background:#0b0b0ded;border-bottom:1px solid #29251d;backdrop-filter:blur(12px)}
+    .nav{min-height:72px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{font-weight:800;letter-spacing:3px;color:var(--gold2);font-size:18px}
+    nav{display:flex;gap:22px;flex-wrap:wrap}nav a{font-size:13px;color:var(--muted)}nav a:hover{color:var(--gold2)}
+    .hero{padding:100px 0 90px;background:radial-gradient(ellipse at 75% 25%,#49391d55,transparent 42%),linear-gradient(135deg,#0b0b0d,#11100e)}
+    .eyebrow{color:var(--gold);font-size:12px;letter-spacing:4px;font-weight:bold}.hero h1{font-size:clamp(38px,7vw,72px);line-height:1.06;max-width:760px;margin:18px 0}.hero h1 span{color:var(--gold2)}
+    .hero p{max-width:590px;color:var(--muted);font-size:17px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+    .btn{display:inline-block;padding:13px 20px;border-radius:5px;font-weight:bold;font-size:13px;letter-spacing:.5px;border:1px solid var(--gold);cursor:pointer}
+    .primary{background:var(--gold);color:#15120b}.secondary{color:var(--gold2);background:transparent}
+    section{padding:76px 0}.section-head{margin-bottom:30px}.section-head small{color:var(--gold);letter-spacing:3px;font-weight:bold}.section-head h2{font-size:clamp(28px,4vw,42px);margin:8px 0}.section-head p{color:var(--muted);margin:0;max-width:650px}
+    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:24px}
+    .card h3{margin:8px 0;color:var(--gold2)}.card p{color:var(--muted);font-size:14px}.price{font-size:25px;font-weight:800;color:var(--gold2);margin:16px 0}.tag{font-size:11px;letter-spacing:2px;color:var(--gold)}
+    .portfolio-card{min-height:190px;display:flex;flex-direction:column;justify-content:end;border-radius:10px;padding:22px;border:1px solid #66512d;background:linear-gradient(145deg,#292116,#111);overflow:hidden;position:relative}
+    .portfolio-card:before{content:"";position:absolute;width:170px;height:170px;border:1px solid #d7b56d66;border-radius:50%;right:-35px;top:-55px;box-shadow:0 0 0 18px #d7b56d12,0 0 0 38px #d7b56d09}
+    .portfolio-card strong{font-size:20px;z-index:1}.portfolio-card span{font-size:12px;color:var(--gold2);z-index:1;letter-spacing:2px}
+    .about{background:#101012}.about-box{display:grid;grid-template-columns:1.2fr .8fr;gap:35px;align-items:center}.about-mark{border:1px solid var(--gold);padding:35px;text-align:center;color:var(--gold2);font-weight:bold;letter-spacing:5px;font-size:25px;border-radius:8px}
+    .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.step{padding:20px;border-left:2px solid var(--gold);background:var(--panel)}
+    .step b{color:var(--gold2)}.step p{color:var(--muted);font-size:14px}
+    form{display:grid;gap:13px;max-width:680px}label{font-size:13px;color:var(--gold2)}input,select,textarea{width:100%;padding:13px;background:#111113;border:1px solid #51452e;border-radius:5px;color:var(--text);font:inherit}textarea{min-height:110px;resize:vertical}
+    .note{font-size:12px;color:var(--muted)}#feedback{color:var(--gold2);min-height:24px;font-size:13px}
+    footer{padding:28px 0;border-top:1px solid var(--line);color:var(--muted);font-size:12px}footer .foot{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+    @media(max-width:760px){.nav{padding:15px 0;align-items:flex-start;flex-direction:column}nav{gap:13px}.grid{grid-template-columns:1fr 1fr}.about-box{grid-template-columns:1fr}.steps{grid-template-columns:1fr}.hero{padding:75px 0}}
+    @media(max-width:500px){.grid{grid-template-columns:1fr}.card{padding:20px}}
+  </style>
 </head>
 <body>
-
-<header>
-<div class="logo">VELLORA STUDIO.</div>
-<nav>
-<a href="#inicio">Início</a>
-<a href="#servicos">Serviços</a>
-<a href="#sobre">Sobre</a>
-<a href="#contato">Contato</a>
-</nav>
-</header>
+<header><div class="wrap nav">
+  <a class="brand" href="#inicio">VELLORA STUDIO</a>
+  <nav aria-label="Navegação principal">
+    <a href="#inicio">Início</a><a href="#servicos">Serviços</a><a href="#portfolio">Portfólio</a><a href="#sobre">Sobre</a><a href="#pedido">Pedidos</a>
+  </nav>
+</div></header>
 
 <main>
-<section class="hero" id="inicio">
-<div class="tag">DESIGN • IDENTIDADE • CRIATIVIDADE</div>
-<h1>Transformamos ideias em <span>design extraordinário.</span></h1>
-<p>Design personalizado, identidade visual e criatividade para destacar sua marca. Tudo isso com elegância e preços acessíveis.</p>
-<a class="btn" href="#servicos">EXPLORAR SERVIÇOS ↗</a>
-</section>
+<section class="hero" id="inicio"><div class="wrap">
+  <div class="eyebrow">DESIGN • IDENTIDADE • CRIATIVIDADE</div>
+  <h1>Ideias que ganham forma.<br><span>Marcas que se destacam.</span></h1>
+  <p>Design personalizado para apresentar seu negócio com mais personalidade, elegância e criatividade.</p>
+  <div class="actions"><a class="btn primary" href="#servicos">VER SERVIÇOS</a><a class="btn secondary" href="#pedido">FAZER UM PEDIDO</a></div>
+</div></section>
 
-<section id="servicos">
-<div class="label">NOSSAS SOLUÇÕES</div>
-<h2>Escolha seu serviço.</h2>
-<div class="cards">
-<div class="card">
-<h3>Arte personalizada</h3>
-<p>Uma arte exclusiva para suas redes sociais.</p>
-<div class="price">R$ 5,00</div>
-<a href="#contato" onclick="escolher('Arte personalizada')">CONTRATAR ↗</a>
-</div>
-<div class="card">
-<h3>Pacote de artes</h3>
-<p>Três artes personalizadas para sua marca.</p>
-<div class="price">R$ 10,00</div>
-<a href="#contato" onclick="escolher('Pacote de 3 artes')">CONTRATAR ↗</a>
-</div>
-<div class="card">
-<h3>Identidade visual</h3>
-<p>Logotipo, foto de perfil e capa para redes sociais.</p>
-<div class="price">R$ 20,00</div>
-<a href="#contato" onclick="escolher('Identidade visual')">CONTRATAR ↗</a>
-</div>
-</div>
-</section>
+<section id="servicos"><div class="wrap">
+  <div class="section-head"><small>NOSSAS SOLUÇÕES</small><h2>Serviços e valores</h2><p>Escolha a opção ideal para sua divulgação. Os valores abaixo são preços iniciais e podem variar conforme a complexidade do projeto.</p></div>
+  <div class="grid">
+    <article class="card"><span class="tag">REDES SOCIAIS</span><h3>Arte personalizada</h3><p>Uma arte criada conforme sua ideia, com cores e informações combinadas com você.</p><div class="price">R$ 10,00</div><a class="btn secondary" href="#pedido" data-service="Arte personalizada">ESCOLHER</a></article>
+    <article class="card"><span class="tag">PACOTES</span><h3>Pacote com 5 artes</h3><p>Conjunto de cinco artes para manter suas publicações com identidade visual.</p><div class="price">R$ 40,00</div><a class="btn secondary" href="#pedido" data-service="Pacote com 5 artes">ESCOLHER</a></article>
+    <article class="card"><span class="tag">PACOTES</span><h3>Pacote com 10 artes</h3><p>Dez artes personalizadas para organizar a divulgação da sua marca.</p><div class="price">R$ 70,00</div><a class="btn secondary" href="#pedido" data-service="Pacote com 10 artes">ESCOLHER</a></article>
+    <article class="card"><span class="tag">IDENTIDADE VISUAL</span><h3>Logo simples</h3><p>Uma proposta de logotipo com visual limpo e objetivo.</p><div class="price">R$ 25,00</div><a class="btn secondary" href="#pedido" data-service="Logo simples">ESCOLHER</a></article>
+    <article class="card"><span class="tag">IDENTIDADE VISUAL</span><h3>Logo personalizado</h3><p>Logotipo desenvolvido a partir das referências e ideias do cliente.</p><div class="price">R$ 45,00</div><a class="btn secondary" href="#pedido" data-service="Logo personalizado">ESCOLHER</a></article>
+    <article class="card"><span class="tag">IDENTIDADE VISUAL</span><h3>Kit de identidade</h3><p>Conjunto visual para deixar a apresentação da marca mais consistente.</p><div class="price">R$ 80,00</div><a class="btn secondary" href="#pedido" data-service="Kit de identidade visual">ESCOLHER</a></article>
+    <article class="card"><span class="tag">DIVULGAÇÃO</span><h3>Cartão de visita</h3><p>Arte digital de cartão de visita pronta para enviar à gráfica.</p><div class="price">R$ 15,00</div><a class="btn secondary" href="#pedido" data-service="Cartão de visita">ESCOLHER</a></article>
+    <article class="card"><span class="tag">DIVULGAÇÃO</span><h3>Banner promocional</h3><p>Design de banner para divulgação digital ou impressão, conforme combinado.</p><div class="price">R$ 15,00</div><a class="btn secondary" href="#pedido" data-service="Banner promocional">ESCOLHER</a></article>
+    <article class="card"><span class="tag">COMÉRCIO</span><h3>Cardápio digital</h3><p>Cardápio organizado com produtos, descrições e preços enviados pelo cliente.</p><div class="price">R$ 30,00</div><a class="btn secondary" href="#pedido" data-service="Cardápio digital">ESCOLHER</a></article>
+  </div>
+</div></section>
 
-<section class="about" id="sobre">
-<div class="label">SOBRE NOSSA AGÊNCIA</div>
-<h2>Elegância em cada detalhe.</h2>
-<p>A VELLORA STUDIO nasceu com a proposta de transformar ideias em projetos visuais criativos. Trabalhamos para oferecer designs personalizados, acessíveis e feitos com atenção aos detalhes.</p>
-</section>
+<section id="portfolio" class="about"><div class="wrap">
+  <div class="section-head"><small>TRABALHOS</small><h2>Portfólio demonstrativo</h2><p>Estes espaços são exemplos de apresentação. Substitua-os por imagens de trabalhos reais assim que tiver projetos prontos.</p></div>
+  <div class="grid">
+    <div class="portfolio-card"><span>01 / SOCIAL MEDIA</span><strong>Arte para redes sociais</strong></div>
+    <div class="portfolio-card"><span>02 / BRANDING</span><strong>Identidade de marca</strong></div>
+    <div class="portfolio-card"><span>03 / DIVULGAÇÃO</span><strong>Banner promocional</strong></div>
+  </div>
+</div></section>
 
-<section id="contato">
-<div class="contact">
-<div class="label">FAÇA SEU PEDIDO</div>
-<h2>Vamos criar algo único?</h2>
-<form id="pedido">
-<input id="nome" placeholder="Seu nome" required>
-<input id="email" type="email" placeholder="Seu e-mail" required>
-<select id="servico" required>
-<option value="">Selecione seu serviço</option>
-<option>Arte personalizada — R$ 5,00</option>
-<option>Pacote de 3 artes — R$ 10,00</option>
-<option>Identidade visual — R$ 20,00</option>
-</select>
-<textarea id="descricao" rows="5" placeholder="Descreva o que você deseja..." required></textarea>
-<button type="submit">ENVIAR PEDIDO ↗</button>
-</form>
-<p id="retorno" style="color:#d5b36b;margin-top:15px"></p>
-</div>
-</section>
+<section id="sobre"><div class="wrap about-box">
+  <div><div class="section-head"><small>SOBRE A VELLORA</small><h2>Elegância em cada detalhe.</h2></div>
+  <p style="color:var(--muted)">A VELLORA STUDIO nasceu com a proposta de transformar ideias em projetos visuais criativos. Nosso objetivo é oferecer designs personalizados, acessíveis e feitos com atenção aos detalhes.</p>
+  <p style="color:var(--muted)">Cada projeto começa com a ideia do cliente: referências, cores, textos e estilo são combinados antes da criação.</p></div>
+  <div class="about-mark">VELLORA<br><span style="font-size:12px;letter-spacing:4px">STUDIO</span></div>
+</div></section>
+
+<section class="about"><div class="wrap">
+  <div class="section-head"><small>COMO FUNCIONA</small><h2>Do pedido à criação</h2></div>
+  <div class="steps"><div class="step"><b>01. Você explica</b><p>Conte qual serviço deseja e envie suas ideias e referências.</p></div><div class="step"><b>02. Alinhamos</b><p>Confirmamos detalhes, prazo e valor antes de começar.</p></div><div class="step"><b>03. Criamos</b><p>O design é preparado e enviado para sua avaliação.</p></div></div>
+</div></section>
+
+<section id="pedido"><div class="wrap">
+  <div class="section-head"><small>FAÇA SEU PEDIDO</small><h2>Vamos criar algo único?</h2><p>Preencha os dados para montar sua mensagem de pedido. Depois, copie e envie pelo canal de contato combinado.</p></div>
+  <form id="orderForm">
+    <div><label for="name">Seu nome</label><input id="name" name="name" required placeholder="Como podemos chamar você?"></div>
+    <div><label for="service">Serviço desejado</label><select id="service" name="service" required><option value="">Selecione um serviço</option><option>Arte personalizada</option><option>Pacote com 5 artes</option><option>Pacote com 10 artes</option><option>Logo simples</option><option>Logo personalizado</option><option>Kit de identidade visual</option><option>Cartão de visita</option><option>Banner promocional</option><option>Cardápio digital</option><option>Outro / Quero orçamento</option></select></div>
+    <div><label for="details">Conte um pouco sobre sua ideia</label><textarea id="details" name="details" placeholder="Cores, textos, estilo, referências e outros detalhes..."></textarea></div>
+    <button class="btn primary" type="submit">GERAR MENSAGEM DO PEDIDO</button>
+    <p class="note">Este formulário não envia os dados automaticamente. Ele apenas prepara uma mensagem para você copiar e enviar. Não informe dados bancários ou senhas.</p>
+    <div id="feedback" role="status" aria-live="polite"></div>
+    <button class="btn secondary" type="button" id="copyBtn" hidden>COPIAR MENSAGEM</button>
+  </form>
+</div></section>
 </main>
-
-<footer>© 2026 VELLORA STUDIO — Design com identidade.</footer>
-
+<footer><div class="wrap foot"><span>© 2026 VELLORA STUDIO — Design com identidade.</span><a href="#inicio">Voltar ao início ↑</a></div></footer>
 <script>
-function escolher(nome){
-const select=document.getElementById('servico');
-select.value=nome==='Arte personalizada'?'Arte personalizada — R$ 5,00':nome==='Pacote de 3 artes'?'Pacote de 3 artes — R$ 10,00':'Identidade visual — R$ 20,00';
-}
-document.getElementById('pedido').addEventListener('submit',function(e){
-e.preventDefault();
-const nome=document.getElementById('nome').value;
-const email=document.getElementById('email').value;
-const servico=document.getElementById('servico').value;
-const descricao=document.getElementById('descricao').value;
-const mensagem=`Olá! Quero fazer um pedido na VELLORA STUDIO.\nNome: ${nome}\nEmail: ${email}\nServiço: ${servico}\nDescrição: ${descricao}`;
-document.getElementById('retorno').textContent='Abrindo seu aplicativo de e-mail...';
-window.location.href='mailto:?subject='+encodeURIComponent('Pedido VELLORA STUDIO')+'&body='+encodeURIComponent(mensagem);
-});
+  let orderMessage = "";
+  const form = document.getElementById("orderForm");
+  const feedback = document.getElementById("feedback");
+  const copyBtn = document.getElementById("copyBtn");
+  document.querySelectorAll("[data-service]").forEach(link => link.addEventListener("click", () => {
+    document.getElementById("service").value = link.dataset.service;
+  }));
+  form.addEventListener("submit", event => {
+    event.preventDefault();
+    const name = document.getElementById("name").value.trim();
+    const service = document.getElementById("service").value;
+    const details = document.getElementById("details").value.trim();
+    orderMessage = `Olá, VELLORA STUDIO! Meu nome é ${name}. Gostaria de solicitar: ${service}.\nDetalhes: ${details || "Ainda vou enviar os detalhes."}`;
+    feedback.textContent = "Mensagem pronta! Clique em “Copiar mensagem” e envie pelo seu canal de atendimento.";
+    copyBtn.hidden = false;
+  });
+  copyBtn.addEventListener("click", async () => {
+    try {
+      await navigator.clipboard.writeText(orderMessage);
+      feedback.textContent = "Mensagem copiada! Agora é só colar na conversa com o cliente.";
+    } catch {
+      feedback.textContent = orderMessage;
+    }
+  });
 </script>
 </body>
 </html>
