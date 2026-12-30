@@ -100,31 +100,63 @@
 </div></section>
 </main>
 <footer><div class="wrap foot"><span>© 2026 VELLORA STUDIO — Design com identidade.</span><a href="#inicio">Voltar ao início ↑</a></div></footer>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 <script>
-  let orderMessage = "";
-  const form = document.getElementById("orderForm");
-  const feedback = document.getElementById("feedback");
-  const copyBtn = document.getElementById("copyBtn");
-  document.querySelectorAll("[data-service]").forEach(link => link.addEventListener("click", () => {
+const SUPABASE_URL = "https://lpntklzaogpvzsualgwc.supabase.co";
+const SUPABASE_KEY = "sb_publishable_Phk_cRGW2EMXvuGg5goVCw_xh-DsCWi";
+
+const banco = window.supabase.createClient(
+  SUPABASE_URL, SUPABASE_KEY
+);
+
+const form = document.getElementById("orderForm");
+const feedback = document.getElementById("feedback");
+const botao = form.querySelector('button[type="submit"]');
+
+botao.textContent = "ENVIAR PEDIDO";
+
+form.querySelector(".note").textContent =
+  "Não informe senhas ou dados bancários.";
+
+document.querySelector("#pedido .section-head p").textContent =
+  "Preencha os dados para enviar seu pedido.";
+
+const contato = document.createElement("input");
+contato.placeholder = "E-mail ou WhatsApp";
+contato.setAttribute("aria-label", "Contato");
+contato.required = true;
+form.insertBefore(contato, botao);
+
+document.querySelectorAll("[data-service]").forEach(link => {
+  link.addEventListener("click", () => {
     document.getElementById("service").value = link.dataset.service;
-  }));
-  form.addEventListener("submit", event => {
-    event.preventDefault();
-    const name = document.getElementById("name").value.trim();
-    const service = document.getElementById("service").value;
-    const details = document.getElementById("details").value.trim();
-    orderMessage = `Olá, VELLORA STUDIO! Meu nome é ${name}. Gostaria de solicitar: ${service}.\nDetalhes: ${details || "Ainda vou enviar os detalhes."}`;
-    feedback.textContent = "Mensagem pronta! Clique em “Copiar mensagem” e envie pelo seu canal de atendimento.";
-    copyBtn.hidden = false;
   });
-  copyBtn.addEventListener("click", async () => {
-    try {
-      await navigator.clipboard.writeText(orderMessage);
-      feedback.textContent = "Mensagem copiada! Agora é só colar na conversa com o cliente.";
-    } catch {
-      feedback.textContent = orderMessage;
-    }
-  });
+});
+
+form.addEventListener("submit", async event => {
+  event.preventDefault();
+  botao.disabled = true;
+  feedback.textContent = "Enviando pedido...";
+
+  try {
+    const { error } = await banco.from("pedidos").insert({
+      nome: document.getElementById("name").value.trim(),
+      contato: contato.value.trim(),
+      servico: document.getElementById("service").value,
+      descricao: document.getElementById("details").value.trim()
+    });
+
+    if (error) throw error;
+
+    feedback.textContent = "Pedido enviado com sucesso!";
+    form.reset();
+  } catch (error) {
+    feedback.textContent = "Erro ao enviar pedido.";
+    console.error(error);
+  } finally {
+    botao.disabled = false;
+  }
+});
 </script>
 </body>
 </html>
